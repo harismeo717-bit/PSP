@@ -1,0 +1,10 @@
+Django==5.1.1
+Pillow
+django-crispy-forms
+crispy-bootstrap5
+psycopg2-binary
+django-extensions
+django-phone-field
+phonenumbers
+geopy
+python-decouple
